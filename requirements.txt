@@ -1,0 +1,12 @@
+chronos-forecasting==3.0.0
+jupyter==1.1.1
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+pandas-datareader==0.11.1
+scikit-learn==1.10.0
+seaborn==0.13.2
+statsmodels==0.15.0
+torch==2.16.0
+transformers==5.27.1
+yfinance==1.9.0
